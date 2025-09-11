@@ -296,5 +296,29 @@
   },
   "notebooks/10_mini_projects/10.9_fortran.ipynb": {
     "10.9_fortran.html": "f3a0d92a"
+  },
+  "notebooks/02_programming_basics/2.5_input_output.ipynb": {
+    "2.5_input_output.html": "fa6a6798"
+  },
+  "notebooks/02_programming_basics/2.6_oop_basics.ipynb": {
+    "2.6_oop_basics.html": "983718f7"
+  },
+  "notebooks/03_data_handling/3.0_introduction_to_data_handling.ipynb": {
+    "3.0_introduction_to_data_handling.html": "0017ec26"
+  },
+  "notebooks/03_data_handling/3.1_principles_of_tidy_data.ipynb": {
+    "3.1_principles_of_tidy_data.html": "f376dd75"
+  },
+  "notebooks/03_data_handling/3.4_reshaping_merging.ipynb": {
+    "3.4_reshaping_merging.html": "73e037f2"
+  },
+  "notebooks/03_data_handling/3.5_feature_engineering_and_calculation.ipynb": {
+    "3.5_feature_engineering_and_calculation.html": "7995facd"
+  },
+  "notebooks/03_data_handling/3.6_data_aggregation.ipynb": {
+    "3.6_data_aggregation.html": "c174b48f"
+  },
+  "notebooks/05_advanced/5.3_advanced_bayesian.ipynb": {
+    "advanced_bayesian.html": "33d3e044"
   }
 }
